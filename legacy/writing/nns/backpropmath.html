@@ -1,0 +1,36 @@
+<link href="../../fakewp2_new_content.css" rel="stylesheet" type="text/css" media="all">
+<link href="../../fakewp2_skin2_content.css" rel="stylesheet" type="text/css" media="all">
+<title>neural networks >> backpropagation</title>
+
+ <div class=wrapper>
+  
+  <div class=header>
+  <div class=header-shadow>
+  <h1>&#8961;  An Intro to Neural Networks  &#8961;</h1>
+  </div>
+  </div>
+
+  <div class=links>
+    <div class=link><a href="../../index.html" title="directory">Home</a></div>
+    <div class=link><a href="../../music/index.html" title="directory">Music</a></div>
+	<div class=link><a href="../../visual/index.html" title="directory">Visual</a></div>
+	<div class=link><a href="../../index.html" title="directory">Writing</a></div>
+	<div class=link><a href="../../misc/index.html" title="directory">Random shit</a></div>
+	<div class=link><a href="../../about/index.html" title="directory">About</a></div>
+  </div>
+  
+  <div class=main><div class=box>  
+  <h2 id=section-1>Parts of a neural network</h2>
+  <div class=inner>
+	<p>This page will go into detail about the final part of a network that truly makes it a learning computer program: backpropagation. In addition, it will cover the mathematics of neural networks.</p>
+	<p>Perhaps the most important function of neural networks, backpropagation is responsible for changing synaptic weights in order to regulate the "strength" of input signals. It is the final box in the comic on page 1.<br>In backpropagation, a network analyzes how far off its prediction was after making a prediction and then changes the synaptic weights to a (hopefully) better value and then does another prediction. This process is repeated until the network reaches the minimum possible error. As a step-by-step process, backpropagation can be seen as follows (under the assumption that the network has already completed one prediction):</p>
+	<ol><li>The network calculates its error: the expected (correct) output is subtracted from the actual output of the network</li><li>The network caclulates how much each synapse caused the error and then changes each weight accordingly</li></ol>
+	<p>The second step is done as follows:<br><center><em>new weights = error * weights * neuron values * inputs</em></center><br>It should be noted that the weights, new weights, neuron values, and inputs are represented by vectors. For example if we have 3 inputs, 2 neurons, and 6 synapses, the function might look like this:<br><center><em>new weights = 0.4 * (0.7, 0.3, -0.3, 0.6, 0.6, 0.5) * (1.06, 0.94) * (1, 0.4, 0.8)</em></center><br></p>
+	<center><p><strong>This page is a WIP</strong><br><img src="../../Pictures/undercon.gif"></p></center>
+	</div></div>
+	<div class=box>
+	<h2 id=section-3><a href="nnparts.html">Back</a></h2>
+	</div>
+	
+  </div>
+  

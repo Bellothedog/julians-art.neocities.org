@@ -1,0 +1,17 @@
+body {
+  font-family: 'zenkaku';
+  font-size: 20px;
+}
+
+.row {
+  display: flex;
+  border-style: dotted none none none;
+  border-color: grey;
+}
+
+.column {
+  border-style: none none none dotted;
+  border-color: grey;
+  padding: 20px;
+  width: 1000px;
+}

@@ -1,0 +1,115 @@
+body {
+  background: #fff;
+  font-size: 0.875em;
+  font-family: monospace;
+  padding: 0;
+  margin: 0;
+  }
+  
+table {
+  border-collapse: collapse;
+}
+
+td,
+th {
+  border: 1px solid #000;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background: rgb(0, 0, 0);
+  }
+  td,
+  th {
+    border: 1px solid #fff;
+  }
+  .box {
+  border: 3px double #333;
+  background: rgb(0, 0, 0);
+  padding: 0;
+  color: white;
+  }
+  .inner {
+  padding: 0.25em 1em 0.3em 1em;
+  font-size: 1.075em;
+  background: rgb(0, 0, 51);
+  }
+  .box h1, .box h2, .box h3, .box h4 {
+  background: #ffe4aa;
+  margin: 0;
+  padding: 0.35em 0.25em 0.3em 0.25em;
+  text-align: center;
+  border-bottom: 3px double #333;
+  color: #000
+  }
+  a {
+  color: #fff;
+  }
+  .link {
+  color: #fff;
+  }
+}
+  
+.wrapper {
+  background: none;
+  top: 0;
+  margin: 0 auto;
+  width: 880px;
+  }
+  
+.sidebar-left, .sidebar-right {
+  width: 175px;
+  }
+  
+.main {
+  width: 880px;
+  margin-left: 0px;
+  }
+  
+.sidebar-left {
+  margin-left: 0px;
+  }
+  
+.wrapper, .links a {
+  color: #4f3d46;
+  }
+  
+.box {
+  border: 3px double #333;
+  background: #fff;
+  padding: 0;
+  }
+  
+.header {
+  border: 3px double #333;
+  background: #ffe4aa;
+  text-align: center;
+  margin-top: 15px;
+  top: 0;
+  height: auto;
+  }
+  
+.links {
+  margin-top: 1em;
+  }
+  
+.title { /*suppress title, since we're putting the title as text in the header box*/
+  display: none;
+  }
+
+.footer {
+  height: 0;
+  }
+  
+.box h1, .box h2, .box h3, .box h4 {
+  background: #ffe4aa;
+  margin: 0;
+  padding: 0.35em 0.25em 0.3em 0.25em;
+  text-align: center;
+  border-bottom: 3px double #333;
+  }
+  
+.inner {
+  padding: 0.25em 1em 0.3em 1em;
+  font-size: 1.075em;
+  }

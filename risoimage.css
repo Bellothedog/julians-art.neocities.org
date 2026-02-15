@@ -1,0 +1,33 @@
+.riso {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  filter: blur(0px) contrast(100); /* threshold on dots */
+  overflow: hidden;
+}
+
+.riso::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: /* at X-pos, invert Y-pos*/
+    
+    radial-gradient(1px at 1px 1.5px, #ff0, #fff), /* Y'know, */
+    radial-gradient(1px at 3PX 0px, #000, #fff); /* Koalas... */
+  background-size: 3px 3px;
+  background-blend-mode: multiply;
+  overflow: hidden;
+}
+
+.riso img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  mix-blend-mode: screen;
+  filter:
+    brightness(0.8) 
+    blur(1.5px) 
+    contrast(150%);
+}

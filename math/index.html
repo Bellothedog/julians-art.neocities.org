@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The web site of julians-art</title>
+  </head>
+  <body>
+    <p>huh? what the fuck is this. where am i</p>
+    <script>
+      MathJax = {
+        tex: {
+          inlineMath: {'[+]': [['$', '$']]}
+        }
+      };
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+    <p>feynman's trick of differentiating under the integral sign:<br>
+    if you have a very difficult integral to solve, for example (don't be scared):<br>
+    $\int_0^\infty e^{-x^2} \cos({5x})dx$<br>
+    you can just turn this integral into a function with regard to a new parameter $t$, $f(t)$, and replace a part of the integral you <i>really</i> don't like with this parameter $t$. in our case, let's replace the 5 in the cosine with t:<br>
+    $f(t)=\int_0^\infty e^{-x^2} \cos({tx})dx$<br>
+    keep in mind that this means our original integral is really just $f(5)$, so the function $f$ when $t=5$.<br>
+    OKAY. SO! NOW! (rubbing my hands together) we can differentiate both sides with respect to $t$:<br>
+    $\frac{d}{dt}(f(t))=\frac{d}{dt}(\int_0^\infty e^{-x^2} \cos({tx})dx)$. this is where we truly get to feynman's trick. let's write it like this so it makes more sense:<br>
+    $f'(t)=\int_0^\infty \frac{d}{dt}(e^{-x^2} \cos({tx}))dx$<br>
+    now. when you're differentiating with respect to $t$, like in the inside integral, $x$ is just a constant. that means that $e^{-x^2}$ stays the same, and our expression $\cos({tx})$ becomes $-x \sin({tx})$. let's rewrite the integral to reflect this:<br>
+    $f'(t)=\int_0^\infty -x e^{-x^2} \sin({tx})dx$<br>
+    now we can just do plain and simple integration by parts, meaning we'll integrate $-x e^{-x^2}$ and differentiate $\sin({tx})$. keep in mind, this is all with respect to $x$ this time!<br>
+    so basically then after doing all that boring stuff we'll have:<br>
+    $f'(t)=-\frac{t}{2} f(t)$. rewritten this gives us:<br>
+    $\frac{df}{f}=-\frac{t}{2}dt$. now keep in mind this is essentially just a different way to write the derivative of our original integral. so we can just integrate it, giving us:<br>
+    $\ln|f|=-\frac{t^2}{4}+C$<br><br>
+    okay im a bit lost. no clue how i managed to understand this for that one exam. i think i was very desperate and also thought this was super fascinating. iirc, basically you now have to go backwards and integrate the derivative and then you can just plug in 5 for $t$ and get the solution to the original integral. anyways time for linguistics, though i will miss calculus a bit because look at how cool this shit is. maybe one day i'll figure out how to integrate languages.
+    </p>
+    
+
+  </body>
+</html>

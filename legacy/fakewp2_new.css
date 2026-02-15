@@ -1,0 +1,66 @@
+/***
+
+THIS CODE HAS BEEN REVAMPED!
+
+IF YOU WANT THE ORIGINAL CSS, GO TO https://eggramen.neocities.org/misc/fakewp_old/fakewp2.css
+
+***/
+
+/*Contains main and sidebar divs*/
+.wrapper-2 {
+  position: relative;
+}
+
+/*Div style for individual links.*/
+.link {
+  text-align: center;
+  display: inline-block;
+  list-style-type: none;
+  float: none;
+  font-weight: bold;
+  font-size: 1.16em;
+  padding: 5px;
+  margin-right: 10px;
+  margin-left: 10px;
+  }
+  
+.link a {
+  text-decoration: none;
+  }
+
+/*These three classes are just for defining the boundaries and size of the main and sidebar columns. Most fancy styling goes in the 'box' class.*/
+.sidebar-left, .main, .sidebar-right {
+  display: inline-block;
+  }
+  
+.sidebar-left, .sidebar-right {
+  width: 200px;
+  position: absolute;
+  top: 0;
+  }
+
+.sidebar-left {
+  margin-left: 10px;
+  }
+  
+.main {
+  margin-left: 220px;
+  width: 710px;
+  }
+  
+.sidebar-right {
+  margin-right: 10px;
+  margin-left: 10px;
+  }
+  
+/*Box used for individual sections in the sidebar, center column, etc.*/
+.box {  
+  padding: 5px 10px 0px 10px;
+  margin: 10px 0px 15px 0px;
+  }
+  
+/*Prevent overflow of large images in main text areas.*/
+.box img {
+  max-width: 100%;
+  height: auto;
+  }

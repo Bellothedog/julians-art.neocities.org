@@ -1,0 +1,15 @@
+  - add descriptions & annotations to stuff!
+  - add typewritings
+  - spruce up about & link pages
+  - project status page
+    - brief description
+    - link to existing materials
+    - ~ start time
+    - color coding for current status
+    - % chance to be completed
+    - % chance of follow-up
+    - ID #
+  // - dark & light mode page-specific
+  - mp3 player
+  - kofi
+  - day-specific motds
